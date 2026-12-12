@@ -186,7 +186,7 @@ def main() -> None:
             break
         except Exception as e:
             health_error = str(e)
-            time.sleep(0.2)
+            time.sleep(1)
 
     if args.headless:
         if not health_ok:
